@@ -376,3 +376,135 @@ html[lang="zh-Hans"] h2 {
     scroll-behavior: auto;
   }
 }
+
+/* Added sections: founder, business details, milestones, next steps */
+
+.founder {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.detail-list {
+  margin: 1.4rem 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.detail-list > div {
+  display: grid;
+  grid-template-columns: minmax(9rem, 0.38fr) minmax(0, 1fr);
+  gap: 0.25rem 1.5rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.detail-list dt {
+  font-weight: 600;
+}
+
+.detail-list dd {
+  margin: 0;
+  color: var(--ink);
+}
+
+.check-list,
+.step-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.check-list li,
+.step-list li {
+  position: relative;
+  padding: 0.7rem 0 0.7rem 2rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.check-list li:first-child,
+.step-list li:first-child {
+  padding-top: 0;
+}
+
+.check-list li:last-child,
+.step-list li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.check-list li::before {
+  content: "";
+  position: absolute;
+  left: 0.25rem;
+  top: 1.35rem;
+  width: 0.55rem;
+  height: 0.3rem;
+  border-left: 2px solid var(--accent);
+  border-bottom: 2px solid var(--accent);
+  transform: rotate(-45deg);
+}
+
+.check-list li:first-child::before {
+  top: 0.65rem;
+}
+
+.step-list li {
+  counter-increment: step;
+}
+
+.step-list li::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0.7rem;
+  width: 1.4rem;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.step-list li:first-child::before {
+  top: 0;
+}
+
+.note-section .section-body {
+  font-size: 1rem;
+  color: var(--ink-muted);
+}
+
+.note-section h2 {
+  font-size: 1.15rem;
+  color: var(--ink-muted);
+}
+
+.privacy-section {
+  border-top: 1px solid var(--line);
+}
+
+.site-footer a {
+  color: var(--ink-muted);
+}
+
+/* 404 page */
+
+.not-found {
+  padding: clamp(4rem, 12vw, 8rem) 0;
+}
+
+.not-found h1 {
+  max-width: none;
+}
+
+.not-found .lead {
+  margin-bottom: 1.6rem;
+}
+
+@media (max-width: 720px) {
+  .detail-list > div {
+    grid-template-columns: 1fr;
+  }
+
+  .nav {
+    gap: 0.6rem 0.9rem;
+  }
+}
