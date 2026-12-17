@@ -1,6 +1,6 @@
 # Jimmy Robotaxi LLC — public website
 
-Static HTML/CSS/JS company site for [jimmyrobotaxi.com](https://jimmyrobotaxi.com). English is the default language; a header toggle switches to Simplified Chinese.
+Static HTML/CSS/JS company site for [jimmyrobotaxi.com](https://jimmyrobotaxi.com). The site is English-only.
 
 Open `index.html` in a browser to review locally, or serve the folder:
 
